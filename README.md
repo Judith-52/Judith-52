@@ -11,14 +11,33 @@
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
 ![Librosa](https://img.shields.io/badge/Librosa-FF6F00?style=flat-square)
 ![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+![PySide6](https://img.shields.io/badge/PySide6-41CD52?style=flat-square&logo=qt&logoColor=white)
 
 ## 📂 Featured Projects
 
-### SynthTone Analyzer
-신디사이저 음색의 특성을 분석하고 머신러닝을 활용하여 음색을 분류하는 프로그램입니다.
+### [SynthTone Analyzer](https://github.com/Judith-52/SynthTone-Analyzer)
 
-### SynthTone Analyzer 2.0
-기존 음색 분석 시스템을 기반으로 비교 분석 및 피드백 기능을 고도화한 후속 프로젝트입니다.
+신디사이저 음색 분석 및 머신러닝 기반 음색 분류 프로그램
+
+- Random Forest 기반 음색 및 파형 분류
+- 직접 제작한 학습용 음원 데이터셋 120개 구축
+- 오디오 특징 분석 및 음색 제작 가이드
+- Tkinter 기반 GUI 구현
+
+**Tech:** Python, Librosa, NumPy, Scikit-learn, Tkinter
+
+### [SynthTone Analyzer 2.0](https://github.com/Judith-52/SynthTone_Analyzer_2.0)
+
+정밀 오디오 분석 및 반복 비교 기반 음색 제작 지원 시스템
+
+- 원본 음원과 제작 음원 간 정밀 비교
+- 배음, 엔벨로프 및 스테레오 특성 분석
+- 측정 기반 우선순위별 수정 가이드
+- 반복 제작 이력 관리 및 결과 시각화
+- PySide6 기반 GUI 구현
+
+**Tech:** Python, DSP, Librosa, NumPy, PySide6
+
 
 ## 🎯 Career Interests
 
